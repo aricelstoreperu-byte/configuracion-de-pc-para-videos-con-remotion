@@ -1,0 +1,92 @@
+[
+ {
+  "text": "Tu",
+  "start_ms": 100,
+  "end_ms": 200
+ },
+ {
+  "text": "estudio",
+  "start_ms": 200,
+  "end_ms": 600
+ },
+ {
+  "text": "de",
+  "start_ms": 600,
+  "end_ms": 700
+ },
+ {
+  "text": "video",
+  "start_ms": 700,
+  "end_ms": 1000
+ },
+ {
+  "text": "ya",
+  "start_ms": 1000,
+  "end_ms": 1100
+ },
+ {
+  "text": "está",
+  "start_ms": 1100,
+  "end_ms": 1400
+ },
+ {
+  "text": "listo.",
+  "start_ms": 1400,
+  "end_ms": 1800
+ },
+ {
+  "text": "Transiciones",
+  "start_ms": 2400,
+  "end_ms": 3100
+ },
+ {
+  "text": "suaves,",
+  "start_ms": 3100,
+  "end_ms": 3700
+ },
+ {
+  "text": "logos",
+  "start_ms": 4000,
+  "end_ms": 4300
+ },
+ {
+  "text": "sin",
+  "start_ms": 4300,
+  "end_ms": 4400
+ },
+ {
+  "text": "fondo",
+  "start_ms": 4400,
+  "end_ms": 5100
+ },
+ {
+  "text": "y",
+  "start_ms": 5300,
+  "end_ms": 5400
+ },
+ {
+  "text": "subtítulos",
+  "start_ms": 5400,
+  "end_ms": 6100
+ },
+ {
+  "text": "que",
+  "start_ms": 6100,
+  "end_ms": 6200
+ },
+ {
+  "text": "siguen",
+  "start_ms": 6200,
+  "end_ms": 6600
+ },
+ {
+  "text": "cada",
+  "start_ms": 6600,
+  "end_ms": 6800
+ },
+ {
+  "text": "palabra.",
+  "start_ms": 6800,
+  "end_ms": 7300
+ }
+]

@@ -1,0 +1,7 @@
+node_modules/
+.venv/
+.models/
+out/
+*.zip
+.env
+.env.*
